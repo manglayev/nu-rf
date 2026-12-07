@@ -66,6 +66,19 @@ function Team()
                             high-frequency circuit design, with a particular focus on wireless power transfer systems,
                             energy harvesting, metamaterials, and the antennas utilized in wireless body area networks.</p>                        
                     </div>
+                    <div className="card">
+                    <img src={Jawad_Ahmad} alt="Jawad" className="photo" />
+                    <div className="container">
+                        <h2>JAWAD AHMAD</h2>
+                        <p>is currently pursuing PhD in the Department of Electrical Engineering at the Nazarbayev
+                            university’s school of engineering and digital sciences. His academic journey began with a Bachelor of
+                            Science in 2017, followed by a Master of Science in 2020, both from the International Islamic University,
+                            Islamabad, Pakistan. His research focuses on cutting-edge areas within electrical engineering,
+                            particularly specializing in wearable antennas for wireless body area networks. He is deeply intrigued by
+                            the potential of mm-wave band MIMO antennas and metamaterial-based antennas for transformative
+                            applications in the medical field.</p>
+                    </div>
+                    </div>
                     </div>
                 </div>
             </div>
@@ -89,19 +102,6 @@ function Team()
                     </div>
                 </div>
                 <div className="column">
-                    <div className="card">
-                    <img src={Jawad_Ahmad} alt="Jawad" className="photo" />
-                    <div className="container">
-                        <h2>JAWAD AHMAD</h2>
-                        <p>is currently pursuing PhD in the Department of Electrical Engineering at the Nazarbayev
-                            university’s school of engineering and digital sciences. His academic journey began with a Bachelor of
-                            Science in 2017, followed by a Master of Science in 2020, both from the International Islamic University,
-                            Islamabad, Pakistan. His research focuses on cutting-edge areas within electrical engineering,
-                            particularly specializing in wearable antennas for wireless body area networks. He is deeply intrigued by
-                            the potential of mm-wave band MIMO antennas and metamaterial-based antennas for transformative
-                            applications in the medical field.</p>
-                    </div>
-                    </div>
                 </div>
                 <div className="column">
                     <div className="card">
