@@ -70,7 +70,7 @@ function Team()
                     <img src={Jawad_Ahmad} alt="Jawad" className="photo" />
                     <div className="container">
                         <h2>JAWAD AHMAD</h2>
-                        <p>is currently pursuing PhD in the Department of Electrical Engineering at the Nazarbayev
+                        <p>is completed PhD in the Department of Electrical Engineering at the Nazarbayev
                             university’s school of engineering and digital sciences. His academic journey began with a Bachelor of
                             Science in 2017, followed by a Master of Science in 2020, both from the International Islamic University,
                             Islamabad, Pakistan. His research focuses on cutting-edge areas within electrical engineering,
